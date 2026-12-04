@@ -21,5 +21,4 @@ Currently studying Japanese.
 | [Xray-Excel](https://github.com/Jithin-J-Nair/Xray-Excel) | Spreadsheet analysis and auto-fix engine |
 | [Luna-AI-v5](https://github.com/Jithin-J-Nair/Luna-AI-v5) | Voice AI agent |
 | [LLM-JP-Bench](https://github.com/Jithin-J-Nair/LLM-JP-Bench) | Japanese LLM evaluation and benchmarking |
-| [Silent-Fleet](https://github.com/Jithin-J-Nair/Silent-Fleet) | NASA Space Apps hackathck project |
-
+| [Silent-Fleet](https://github.com/Jithin-J-Nair/Silent-Fleet) | NASA Space Apps hackathon project |
