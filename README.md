@@ -17,11 +17,10 @@ I build full-stack products around language models, voice, evaluation, and inter
 | [Shopper-reply-drafter](https://github.com/Jithin-J-Nair/Shopper-reply-drafter) | Drafts shopper replies from the attached product catalog only, and returns a fixed refusal when the record has no answer. |
 | [Website-Cloner-JP](https://github.com/Jithin-J-Nair/Website-Cloner-JP) | Clean-room Next.js reconstruction of a public interactive 3D website, using React Three Fiber, GSAP, and Lenis. |
 | [Tokyo-Concept](https://github.com/Jithin-J-Nair/Tokyo-Concept) | Photorealistic 3D explorer for Shibuya (Google 3D Tiles) and an illustrated diorama of the scramble. |
-| [Animated-login](https://github.com/Jithin-J-Nair/Animated-login) | Animated login reference. The repository holds a video file and a license. |
 
 ## Tech stack
 
-Union of direct dependencies and runtimes in the repositories above. Animated-login has no application dependencies.
+Union of direct dependencies and runtimes in the repositories above.
 
 | Area | Technologies |
 | --- | --- |
